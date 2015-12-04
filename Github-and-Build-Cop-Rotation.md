@@ -16,6 +16,7 @@
            * [SIGs](https://github.com/orgs/kubernetes/teams?utf8=%E2%9C%93&query=sig-)
         * If the issue is reporting broken builds, broken e2e tests, or other obvious P0 issues, label the issue with priority/P0 and assign it to someone. This is the only situation in which you should add a priority/* label
           * non-P0 issues do not need a reviewer assigned initially
+        * Assign any issues related to Vagrant to @derekwaynecarr (and @mention him in the issue)
       * All incoming PRs should be assigned a reviewer. 
         * unless it is a WIP (Work in Progress), RFC (Request for Comments), or design proposal.
         * An auto-assigner [should do this for you] (https://github.com/kubernetes/kubernetes/pull/12365/files)
