@@ -18,12 +18,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 * [Auto-scaling](https://groups.google.com/forum/#!forum/kubernetes-sig-autoscaling)
 * [Federation](https://groups.google.com/forum/#!forum/kubernetes-sig-federation)
 * [Network](https://groups.google.com/forum/#!forum/kubernetes-sig-network)
-* Scalability: 
-  * Leads: Bob Wise (@countspongebob) and Joe Beda (@jbeda)
-  * Slack Channel: [#sig-scale](https://kubernetes.slack.com/messages/sig-scale/).  [Archive](http://kubernetes.slackarchive.io/sig-scale/)
-  * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scale)
-  * Meetings: Thursdays at 9am pacific.  Contact Joe or Bob for invite. [Notes](https://docs.google.com/a/bobsplanet.com/document/d/1hEpf25qifVWztaeZPFmjNiJvPo-5JX1z0LSvvVY5G2g/edit?usp=drive_web
-)
+* [Scalability](https://github.com/kubernetes/kubernetes/wiki/SIG-Scalability) (sub-wiki page)
 * [Storage](https://groups.google.com/forum/#!forum/kubernetes-sig-storage)
 * [Configuration](https://groups.google.com/forum/#!forum/kubernetes-sig-config)
 * [Testing](https://groups.google.com/forum/#!forum/kubernetes-sig-testing)
