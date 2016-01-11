@@ -12,6 +12,7 @@
    * [Legacy] [IRC](irc://irc.freenode.net/#google-containers) (irc.freenode.net #google-containers): watch IRC for questions and try to redirect users to Slack. Also check out the [IRC logs](https://botbot.me/freenode/google-containers/).
 
 In general, try to direct support questions to:
+
 1. Documentation, such as the [user guide](https://github.com/kubernetes/kubernetes/blob/master/docs/user-guide/README.md) and [troubleshooting guide](https://github.com/kubernetes/kubernetes/blob/master/docs/troubleshooting.md)
 2. Stackoverflow
 
