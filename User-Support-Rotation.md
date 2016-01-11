@@ -26,8 +26,8 @@ If you see questions on a forum other than Stackoverflow, try to redirect them t
     The Kubernetes team scans stackoverflow on a regular basis, and will try to ensure your questions don't go unanswered.
 
     Before posting a new question, please search stackoverflow for answers to similar questions, and also familiarize yourself with:
-      * [the user guide](http://kubernetes.io/v1.0/)
-      * [the troubleshooting guide](http://kubernetes.io/v1.0/docs/troubleshooting.html)
+      * [the user guide](http://kubernetes.io/v1.1/)
+      * [the troubleshooting guide](http://kubernetes.io/v1.1/docs/troubleshooting.html)
 
     Again, thanks for using Kubernetes.
 
