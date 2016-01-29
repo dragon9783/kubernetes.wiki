@@ -4,7 +4,7 @@ Proposed end-of-milestone timeline
   * only bugfixes, not features after this date
   * begin code slush on head, turn away features and large refactors
   * cut Alpha release candidate
-* Feb 19 - declare Beta
+* Feb 19 (+2w from Alpha) - declare Beta
   * cut Beta RC and branch head to a 1.2-only branch
   * end code slush on master, open for 1.3+ work
 * Mar 7 (+2w from Beta) - release 1.2
