@@ -14,21 +14,21 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 
 ## Groups
 
-* [API Machinery, Plugins, Principles](https://groups.google.com/forum/#!forum/kubernetes-sig-api-machinery)
-* [Auto-scaling](https://groups.google.com/forum/#!forum/kubernetes-sig-autoscaling)
-* [Federation](https://groups.google.com/forum/#!forum/kubernetes-sig-federation)
-* [Network](https://groups.google.com/forum/#!forum/kubernetes-sig-network)
-* [Scalability](https://github.com/kubernetes/kubernetes/wiki/SIG-Scalability) (sub-wiki page)
-* [Storage](https://groups.google.com/forum/#!forum/kubernetes-sig-storage)
-* [Configuration](https://groups.google.com/forum/#!forum/kubernetes-sig-config)
-* [Testing](https://groups.google.com/forum/#!forum/kubernetes-sig-testing)
-* [UI](https://groups.google.com/forum/#!forum/kubernetes-sig-ui)
-* [Node](https://groups.google.com/forum/#!forum/kubernetes-sig-node)
-* [Big Data](https://groups.google.com/forum/#!forum/kubernetes-sig-big-data)
-* Scheduling and resource management
-  * Slack Channel: [#sig-scheduling](https://kubernetes.slack.com/messages/sig-scheduling/). Join via http://slack.kubernetes.io/.
-  * [Mailing list](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling)
-  * Meetings alternate between Mondays at 1 PM PT and Wednesdays at 12:30 AM PT. First Monday meeting is Dec 7, first Wednesday meeting is Dec 16.
+| Name | Leads | Group | Slack Channel | Meetings |
+|------|-------|-------|---------------|----------|
+| [API Machinery, Plugins, Principles](https://github.com/kubernetes/kubernetes/wiki/SIG-API-Machinery) | [@lavalamp (Daniel Smith, Google)](https://github.com/lavalamp) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-api-machinery) | [#sig-api-machinery](https://kubernetes.slack.com/messages/sig-api-machinery/) | ??? |
+| [Autoscaling](https://github.com/kubernetes/kubernetes/wiki/SIG-Autoscaling) | [@jsz (Leon Szpilewski, Google)](https://github.com/jsz) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-autoscaling) | [#sig-autoscaling](https://kubernetes.slack.com/messages/sig-autoscaling/) | Biweekly (or triweekly) on Thurs at 0830 PT |
+| [Big Data](https://github.com/kubernetes/kubernetes/wiki/SIG-big-data) | [@zmerlynn (Zach Loafman, Google)](https://github.com/zmerlynn)<br>[@timothysc (Timothy St. Clair, Red Hat)](https://github.com/timothysc)<br>[@wattsteve (Steve Watt, Red Hat)](https://github.com/wattsteve) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-big-data) | [#sig-big-data](https://kubernetes.slack.com/messages/sig-big-data/) | Bi-weekly on Mondays at 1300 PT |
+| [Configuration](https://github.com/kubernetes/kubernetes/wiki/SIG-Configuration) | [@jackgr (Jack Greenfield, Google)](https://github.com/jackgr)<br>[@bgrant0607 (Brian Grant, Google)](https://github.com/bgrant0607)<br>[@ghodss (Sam Ghods, Box)](https://github.com/ghodss) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-config) | [#sig-configuration](https://kubernetes.slack.com/messages/sig-configuration/) | Weekly on Wednesdays at 1300 PT |
+| [Federation](https://github.com/kubernetes/kubernetes/wiki/SIG-Federation) | [@quinton-hoole (Quinton Hoole, Google)](https://github.com/quinton-hoole) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-federation) | [#sig-federation](https://kubernetes.slack.com/messages/sig-federation/) | ??? |
+| [Network](https://github.com/kubernetes/kubernetes/wiki/SIG-Network) | [@thockin (Tim Hockin, Google)](https://github.com/thockin)<br> [@dcbw (Dan Williams, Red Hat)](https://github.com/dcbw) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-network) | [#sig-network](https://kubernetes.slack.com/messages/sig-network/) | (unknown frequency) 0700 Fridays |
+| [Node](https://github.com/kubernetes/kubernetes/wiki/SIG-Node) | [@dchen1107 (Dawn Chen, Google)](https://github.com/dchen1107)<br>[@jonboulle (Jonathan Boulle, CoreOS)](https://github.com/jonboulle)<br>[@derekwaynecarr (Derek Carr, Red Hat)](https://github.com/derekwaynecarr) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-node) | [#sig-node](https://kubernetes.slack.com/messages/sig-node/) | Weekly on Wednesdays at 11:00 PT |
+| [Scalability](https://github.com/kubernetes/kubernetes/wiki/SIG-Scalability) | [@lavalamp (Daniel Smith, Google)](https://github.com/lavalamp)<br>[@countspongebob (Bob Wise, Samsung SDS)](https://github.com/countspongebob)<br>[@jbeda (Joe Beda)](https://github.com/jbeda) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-scale) | [#sig-scale](https://kubernetes.slack.com/messages/sig-scale/) | Weekly on Thursdays at 0900 PT |
+| [Scheduling](https://github.com/kubernetes/kubernetes/wiki/SIG-Scheduling) | [@davidopp (David Oppenheimer, Google)](https://github.com/davidopp)<br>[@timothysc (Timothy St. Clair, Red Hat)](https://github.com/timothysc) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling) | [#sig-scheduling](https://kubernetes.slack.com/messages/sig-scheduling/) | Alternate between Mondays at 1 PM PT and Wednesdays at 12:30 AM PT |
+| [Storage](https://github.com/kubernetes/kubernetes/wiki/SIG-Storage) | [@saad-ali (Saad Ali, Google)](https://github.com/saad-ali)<br>[@markturansky (Mark Turansky, Red Hat)](https://github.com/markturansky) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-storage) | [#sig-storage](https://kubernetes.slack.com/messages/sig-storage/) | Bi-weekly Tuesdays 11 AM PST (or more frequently) |
+| [Testing](https://github.com/kubernetes/kubernetes/wiki/SIG-Testing) | [@ihmccreery (Isaac Hollander McCreery, Google)](https://github.com/ihmccreery) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-testing) | [#sig-testing](https://kubernetes.slack.com/messages/sig-testing/) | ??? |
+| [UI](https://github.com/kubernetes/kubernetes/wiki/SIG-UI) | [@bryk (Piotr Bryk, Google)](https://github.com/bryk)<br> (others?) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-ui) | [#sig-ui](https://kubernetes.slack.com/messages/sig-ui/) | Bi-weekly Wednesdays at 9 AM PT |
+| [Scheduling](https://github.com/kubernetes/kubernetes/wiki/SIG-Scheduling) | [@davidopp (David Oppenheimer, Google)](https://github.com/davidopp)<br>[@timothysc (Timothy St. Clair, Red Hat)](https://github.com/timothysc) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-scheduling) | [#sig-scheduling](https://kubernetes.slack.com/messages/sig-scheduling/) | Alternate between Mondays at 1 PM PT and Wednesdays at 12:30 AM PT |
 
 ## Other possible groups
 
