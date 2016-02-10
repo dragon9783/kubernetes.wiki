@@ -1,0 +1,1 @@
+This page has moved to [docs/devel/on-call-build-cop.md](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/on-call-build-cop.md).
