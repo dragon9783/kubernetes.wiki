@@ -1,0 +1,1 @@
+This page has moved to [docs/devel/on-call-rotations.md](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/on-call-rotations.md).
