@@ -6,7 +6,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
   * Put a description of the topic in the welcome message
 * Ask a repo maintainer to create a github label, if one doesn't already exist: area/foo
 * If you wish, create a new [kubernetes.slack.com](http://kubernetes.slack.com) channel (#sig-foo).  Users can join at [slack.kubernetes.io](http://slack.kubernetes.io).
-* Organize video meetings as needed. No need to wait for [Thursday Community Hangout (https://docs.google.com/document/d/1VQDIAB0OqiSjIHI8AWMvSdceWhnz56jNpZrLs6o7NJY/edit#) to discuss. Can report summary of SIG activities there.
+* Organize video meetings as needed. No need to wait for [Thursday Community Hangout](https://docs.google.com/document/d/1VQDIAB0OqiSjIHI8AWMvSdceWhnz56jNpZrLs6o7NJY/edit#) to discuss. Can report summary of SIG activities there.
  * Request a Zoom account from @sarahnovotny if you expect more than 30 attendees or attendees from China.
  * add the meeting to the community meeting calendar by inviting cgnt364vd8s86hr2phapfjc6uk@group.calendar.google.com.
 * Use existing proposal and PR process
