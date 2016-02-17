@@ -2,6 +2,10 @@ This group is for discussion about application configuration and deployment in K
 
 For Kubernetes cluster configuration and deployment, see [SIG-Cluster-Ops](SIG-Cluster-Ops).
 
+[Google group](https://groups.google.com/forum/#!forum/kubernetes-sig-config)
+
+[Slack](kubernetes.slack.com/messages/sig-configuration/)
+
 [Meeting Notes](https://docs.google.com/document/d/1FZ_jiOdBZ_bfPD5Y3QMcfs2SCx956QLc9_E0QdR_l20/edit)
 
 [Hangout](https://hangouts.google.com/hangouts/_/google.com/kubernetes-sig-config)
