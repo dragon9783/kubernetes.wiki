@@ -8,4 +8,4 @@ For Kubernetes cluster configuration and deployment, see [SIG-Cluster-Ops](SIG-C
 
 Meetings are Wednesdays, 10am Pacific (US):
 * [Meeting Notes](https://docs.google.com/document/d/1FZ_jiOdBZ_bfPD5Y3QMcfs2SCx956QLc9_E0QdR_l20/edit)
-* [Hangout](https://hangouts.google.com/hangouts/_/google.com/kubernetes-sig-config)
+* [Hangout](https://hangouts.google.com/hangouts/_/google.com/kube-sig-config)
