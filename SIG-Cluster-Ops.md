@@ -5,6 +5,10 @@ SIG Cluster Ops
 
 Meeting Time: Friday @ 1 PT (so we can end the week with Ops)
 
+[Google Group](https://groups.google.com/forum/#!forum/kubernetes-sig-cluster-ops)
+
+[Slack](https://kubernetes.slack.com/messages/sig-cluster-ops/)
+
 Co-leaders
 * Rob Hirschfeld (@zehicle, rob@rackn.com)
 * Vacant
