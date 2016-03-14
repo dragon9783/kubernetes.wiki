@@ -34,7 +34,7 @@ Special interest groups are for discussing subtopics within the broader Kubernet
 | [Storage](https://github.com/kubernetes/kubernetes/wiki/SIG-Storage) | [@saad-ali (Saad Ali, Google)](https://github.com/saad-ali)<br>[@markturansky (Mark Turansky, Red Hat)](https://github.com/markturansky) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-storage) | [#sig-storage](https://kubernetes.slack.com/messages/sig-storage/) | Bi-weekly Tuesdays 11 AM PST (or more frequently) |
 | [Testing](https://github.com/kubernetes/kubernetes/wiki/SIG-Testing) | [@ihmccreery (Isaac Hollander McCreery, Google)](https://github.com/ihmccreery) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-testing) | [#sig-testing](https://kubernetes.slack.com/messages/sig-testing/) | [Tuesdays at 10:30 AM PT](https://zoom.us/j/553910​341) |
 | [UI](https://github.com/kubernetes/kubernetes/wiki/SIG-UI) | [@bryk (Piotr Bryk, Google)](https://github.com/bryk)<br> (others?) | [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-ui) | [#sig-ui](https://kubernetes.slack.com/messages/sig-ui/) | Bi-weekly Wednesdays at 9 AM PT |
-
+| [Windows](https://github.com/kubernetes/kubernetes/wiki/SIG-Windows) | [@preillyme (Patrick Reilly, Kismatic)](https://github.com/preillyme)<br> [ @sschuller (Sinclair Schuller, Apprenda](https://github.com/sschuller)| [Group](https://groups.google.com/forum/#!forum/kubernetes-sig-windows) | [#sig-windows](https://kubernetes.slack.com/messages/sig-windows) | Bi-weekly Tuesdays at 10:00 AM PT |
 ## Other possible groups
 
 * QoS
