@@ -3,9 +3,10 @@ _(in draft; last update 3/14)_
 #Learnings from 1.2
 The k8s 1.2 release was laid out approximately as:
 - 8w of coding, then declare "feature complete" (no major features or refactors allowed after here)
-- 2w of bug fixes and testing, then release last Alpha
-- 2w of bug fixes and testing, then declare Beta, release and branch (head in code slush at this point)
+- 2w of bug fixes and testing, then release last Alpha (head in code slush these two weeks)
+- 2w of bug fixes and testing, then declare Beta, release and branch (head in code slush these two weeks)
 - 2w of bug fixes and docs work post Beta, then release 1.2 Final
+
 None of these dates were considered "hard dates", but more of a guideline towards a 3 month release cycle.
 
 In reality, many features were not finished in time for the feature complete date, which slipped about 2w (and even then still had some features finishing up after).  The branch/beta date ended up slipping 2w in line.  The final release ended up slipping 1.5w, so was brought in by a couple of days.  We ended up slipping many docs updates past the binary release.
@@ -20,8 +21,8 @@ Kubernetes 1.2 shipped mid-March, so to maintain our 3m minor revision trend, we
 
 That would look like:
 - 9w of coding, then declare "feature complete" (no major features or refactors allowed after here)
-- 1w of bug fixes and testing, then release last Alpha
-- 2w of bug fixes and testing, then declare Beta, release and branch (head in code slush at this point)
+- 1w of bug fixes and testing, then release last Alpha (head in code slush this week)
+- 2w of bug fixes and testing, then declare Beta, release and branch (head in code slush these two weeks)
 - 2w of bug fixes and docs work post Beta, then release 1.3 Final
 
 ###Mar 21 - Mar 25
