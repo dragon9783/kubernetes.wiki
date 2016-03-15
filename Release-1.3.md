@@ -76,6 +76,12 @@ That would look like:
 #Key features
 
 _(link to GitHub feature query TBD)_
+
+###Release Blocking Features
 - PetSet (improved support for stateful applications)
 - Ubernetes (cluster federation)
 - Scalability (supported cluster size)
+- Federated Testing (outside Google)
+
+###Other In-Scope Features
+...
