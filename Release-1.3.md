@@ -1,4 +1,4 @@
-_(in draft; last update 3/14)_
+_(in draft; last update 3/23)_
 
 #Learnings from 1.2
 The k8s 1.2 release was laid out approximately as:
@@ -77,11 +77,11 @@ That would look like:
 
 _(link to GitHub feature query TBD)_
 
-###Release Blocking Features
+###Release Blocking Features (tag with "v1.3" milestone, "feature-blocking" label) 
 - PetSet (improved support for stateful applications)
 - Ubernetes (cluster federation)
 - Scalability (supported cluster size)
 - Federated Testing (outside Google)
 
-###Other In-Scope Features
+###Other In-Scope Features (tag with "v1.3" milestone, "feature" label) 
 ...
