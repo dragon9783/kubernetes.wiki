@@ -77,12 +77,12 @@ That would look like:
 
 _(link to GitHub feature query TBD)_
 
-###Release Blocking Features (tag with "v1.3" milestone, "feature-blocking" label) 
+###Release Blocking Features (tag with "v1.3" milestone, "kind/feature", "priority/P0" labels) 
 - PetSet (improved support for stateful applications)
 - Ubernetes (cluster federation)
 - Scalability (supported cluster size)
 - Federated Testing (outside Google)
 - ...
 
-###Other In-Scope Features (tag with "v1.3" milestone, "feature" label) 
+###Other In-Scope Features (tag with "v1.3" milestone, "kind/feature", "priority/P1" labels) 
 - ...
