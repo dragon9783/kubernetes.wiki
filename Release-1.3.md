@@ -1,4 +1,4 @@
-_(in draft; last update 3/23)_
+_(approved; last update 3/23)_
 
 #Learnings from 1.2
 The k8s 1.2 release was laid out approximately as:
@@ -62,6 +62,7 @@ That would look like:
 
 ###May 30 - Jun 3
 - Bugfix week 2
+- US holiday on Mon May 30
 
 ###Jun 6 - Jun 10
 - Bugfix week 3
