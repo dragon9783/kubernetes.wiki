@@ -25,11 +25,12 @@ Current components/efforts/teams and their gh teams and leads:
   * GC: @mikedanese
   * Namespace: @derekwaynecarr
   * PersistentVolume: @saadali, @jsafrane
-  * PodAutoscaler: <see auto-scaling>
+  * PodAutoscaler: see auto-scaling
   * ResourceQuota: @derekwaynecarr
   * ServiceAccount: @liggitt
   * Route: @cjcullen
 * Auto-scaling: @kubernetes/autoscaling, @fgrzadkowski
+* DNS: @ArtfulCoder
 * Scalability, including scheduler performance/scalability: @kubernetes/sig-scalability, @wojtek-t
 * Testing / test infrastructure: @kubernetes/sig-testing, 
 * Release infrastructure: @kubernetes/release-maintainers, @david-mcmahon
