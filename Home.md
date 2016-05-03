@@ -29,7 +29,7 @@ Current components/efforts/teams and their gh teams and leads:
   * ResourceQuota: @derekwaynecarr
   * ServiceAccount: @liggitt
   * Route: @cjcullen
-  * Auto-scaling: @kubernetes/autoscaling, @fgrzadkowski
+* Auto-scaling: @kubernetes/autoscaling, @fgrzadkowski
 * Scalability, including scheduler performance/scalability: @kubernetes/sig-scalability, @wojtek-t
 * Testing / test infrastructure: @kubernetes/sig-testing, 
 * Release infrastructure: @kubernetes/release-maintainers, @david-mcmahon
