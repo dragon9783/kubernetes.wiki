@@ -40,3 +40,4 @@ Current components/efforts/teams and their gh teams and leads:
 * Deployment Manager / Helm: @kubernetes/helm-maintainers, @technosophos
 * Mesos: @kubernetes/kube-mesos, @jdef
 * AWS: @kubernetes/sig-aws, @justinsb
+* OpenStack: @xsgordon, @idvoretskyi
