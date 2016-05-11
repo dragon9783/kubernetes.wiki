@@ -11,7 +11,7 @@ Meeting Time: Friday @ 1 PT (so we can end the week with Ops)
 
 Co-leaders
 * Rob Hirschfeld (@zehicle, rob@rackn.com)
-* Vacant
+* Mike Danese (@mikedanese)
 
 Mission
 -------
