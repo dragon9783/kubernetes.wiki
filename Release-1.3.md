@@ -1,4 +1,4 @@
-_(approved; last major update 3/23)_
+_(approved; last update 5/19)_
 
 #Learnings from 1.2
 The k8s 1.2 release was laid out approximately as:
@@ -54,8 +54,10 @@ That would look like:
 
 ###May 16 - May 20
 - Feature coding week 9
+- Feature Complete due end of day May 20 (slipped by one business day to May 23)
 
 ###May 23 - May 27
+- Feature Complete due end of day May 23
 - Bugfix week 1
 - enter code slush
 - cut final Alpha end of week
@@ -75,8 +77,6 @@ That would look like:
 - release 1.3 Final
 
 #Key features
-
-_(link to GitHub feature query TBD)_
 
 ###Release Blocking Features
 - PetSet (improved support for stateful applications)
