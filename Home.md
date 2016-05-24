@@ -20,7 +20,7 @@ Current components/efforts/teams and their gh teams and leads:
   * Job: @erictune, @soltysh, labels: team/control-plane
   * Deployment: @kubernetes/deployment, @bgrant0607, labels: area/app-config-deployment, team/ux
   * NodeController: @davidopp, labels: team/control-plane
-  * DaemonSet: @mikedanese, @bgrant0607, labels: team/ux
+  * DaemonSet: @kubernetes/daemonset, labels: team/ux
   * Service/Endpoints: @bprashanth, labels: team/cluster
   * GC: @mikedanese, labels: team/control-plane
   * Namespace: @derekwaynecarr, labels: team/control-plane
