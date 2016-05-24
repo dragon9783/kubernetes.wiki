@@ -8,7 +8,7 @@ Current components/efforts/teams and their gh teams and leads:
 * Docs: @kubernetes/docs, @johndmulhausen, labels: kind/documentation, team/ux
 * Chinese docs: @kubernetes/chinese-docs-maintainers, @hurf
 * Examples: @kubernetes/examples, @jeffmendoza, labels: kind/example, team/ux
-* Admission controllers: @erictune, @derekwaynecarr, labels: team/control-plane
+* Admission controllers: @erictune, @derekwaynecarr, @davidopp, labels: team/control-plane
 * API: @kubernetes/kube-api, @bgrant0607, labels: team/api
 * API machinery (client/server, encoding/decoding/conversion, etcd): @kubernetes/sig-api-machinery, @lavalamp, labels: team/CSI-API Machinery SIG
 * Node (kubelet, docker/rkt, node bootstrap): @kubernetes/sig-node, @dchen1107, labels: team/node
@@ -19,7 +19,7 @@ Current components/efforts/teams and their gh teams and leads:
   * ReplicationController/ReplicaSet: @bprashanth, labels: team/ux
   * Job: @erictune, @soltysh, labels: team/control-plane
   * Deployment: @kubernetes/deployment, @bgrant0607, labels: area/app-config-deployment, team/ux
-  * NodeController: @davidopp, labels: team/control-plane
+  * NodeController: @davidopp, @gmarek, labels: team/control-plane
   * DaemonSet: @kubernetes/daemonset, labels: team/ux
   * Service/Endpoints: @bprashanth, labels: team/cluster
   * GC: @mikedanese, labels: team/control-plane
