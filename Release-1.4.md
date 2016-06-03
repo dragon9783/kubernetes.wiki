@@ -11,7 +11,7 @@ Going from 14w to 11w per release seems feasible if we hold feature complete str
 
 ###1.4 Overview
 - June 27 flake week (1w)
-- July 5 coding start (7w)
+- July 3 coding start (7w)
 - Aug 19 feature complete, move to bugfix (4w)
 - Sept 16 release
 
