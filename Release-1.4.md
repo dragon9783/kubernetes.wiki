@@ -5,7 +5,9 @@ Kubernetes 1.3 ships June 24.  To land 2 more releases in 2016, we should aim fo
 
 A proposal so far has been to not immediately enter 1.4 after 1.3, and to actually build in a week for focusing on flakes and testing across our dev community.
 
-To fit these milestones in, the best format appears to be 7w of coding, 4w of stabilization/release.  1.3 was 9w coding and 5w of stabilization.  Going from 14w to 11w per release seems feasible if we hold feature complete strongly (as we did for the first time in 1.3) and we make significant test/flake investments (which we plan to do/are doing).
+To fit these milestones in, the best format appears to be 7w of coding, 4w of stabilization/release.  1.3 was 9w coding and 5w of stabilization.
+
+Going from 14w to 11w per release seems feasible if we hold feature complete strongly (as we did for the first time in 1.3) and we make significant test/flake/queue investments (which we plan to do/are doing).  It also means if a given feature misses feature complete for 1.4, 1.5 isn't quite as far away, so it's a bit less painful.
 
 ###1.4 Overview
 - June 27 flake week (1w)
