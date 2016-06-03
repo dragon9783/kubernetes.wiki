@@ -7,13 +7,13 @@ A proposal so far has been to not immediately enter 1.4 after 1.3, and to actual
 
 To fit these milestones in, the best format appears to be 7w of coding, 4w of stabilization/release.  1.3 was 9w coding and 5w of stabilization.  Going from 14w to 11w per release seems feasible if we hold feature complete strongly (as we did for the first time in 1.3) and we make significant test/flake investments (which we plan to do/are doing).
 
-##1.4 overview
+###1.4 Overview
 - June 27 flake week (1w)
 - July 5 coding start (7w)
 - Aug 19 feature complete, move to bugfix (4w)
 - Sept 16 release
 
-##1.5 overview
+###1.5 Overview
 - Sept 19 coding start (7w)
 - Nov 4 feature complete, move to bugfix (5w, includes US Thanksgiving holiday)
 - Dec 9 release
