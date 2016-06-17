@@ -2,6 +2,8 @@ Primary documentation is on http://kubernetes.io.
 
 Project wiki pages are on the right.
 
+Community involvement including SIGs, Slack, and community meeting information are documented in [kubernetes/community] (https://github.com/kubernetes/community#kubernetes-community-documentation).
+
 Current components/efforts/teams and their gh teams and leads:
 * UI: @kubernetes/dashboard-maintainers, @bryk
 * Kubectl: @kubernetes/kubectl, @bgrant0607, labels: component/kubectl, team/ux
