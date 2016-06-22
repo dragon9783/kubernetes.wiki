@@ -79,7 +79,4 @@ That would look like:
 #Key features
 
 ###Release Blocking Features
-- PetSet (improved support for stateful applications)
-- Ubernetes (cluster federation)
-- Scalability (supported cluster size)
-- Federated Testing (outside Google)
+https://docs.google.com/spreadsheets/d/1rrt179VjClAfMYnh8NwC_RLJbdI5j6zcVkW1z14vPR0
