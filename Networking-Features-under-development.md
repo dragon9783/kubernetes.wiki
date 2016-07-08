@@ -22,7 +22,10 @@ P1 - IP Subnets for Nodes (Need Prashanth to help design "cloud provider" interf
 Tracking Issues:
 https://github.com/kubernetes/kubernetes/issues/28651
 
-P1 - Ingress+Letsencrypt addon (https://github.com/kubernetes/kubernetes/issues/19899)
+P1 - Ingress+Letsencrypt addon
+
+Tracking Issues:
+https://github.com/kubernetes/kubernetes/issues/19899
 
 P1 - CNI/Kubenet Continue to push as much functionality as possible to upstream.
 
