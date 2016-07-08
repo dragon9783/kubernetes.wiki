@@ -7,6 +7,9 @@ Tracking Issues:
 
 P0 - DNS SPOF, Autoscaling and GKE concerns - SPOF and upgrade path without downtime.
 
+Tracking Issues:
+https://github.com/kubernetes/kubernetes/issues/28648
+
 P0 - Resolve cbr0 hairpin packets issue - either a) push for kernel fix, b) tunnel laundry 
 
 P0 - Network Plugin + Container runtime interface. Node team is working on container runtime interface. Network plugin has to fit in. We must maintain the integrity of the plugin boundary.
