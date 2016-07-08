@@ -54,3 +54,5 @@ P2 - Kube-proxy Monitoring (Need more background from Tim on this feature)
 
 P3. DNS Domain Name format flip.
 
+- [28665](https://github.com/kubernetes/kubernetes/issues/28665)
+
