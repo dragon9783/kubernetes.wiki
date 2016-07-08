@@ -12,6 +12,9 @@ https://github.com/kubernetes/kubernetes/issues/28648
 
 P0 - Resolve cbr0 hairpin packets issue - either a) push for kernel fix, b) tunnel laundry 
 
+Tracking Issues:
+https://github.com/kubernetes/kubernetes/issues/28650
+
 P0 - Network Plugin + Container runtime interface. Node team is working on container runtime interface. Network plugin has to fit in. We must maintain the integrity of the plugin boundary.
 
 P1 - IP Subnets for Nodes (Need Prashanth to help design "cloud provider" interface)
