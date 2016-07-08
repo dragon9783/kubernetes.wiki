@@ -50,5 +50,7 @@ P2 - Decouple bootstrapping for host network and pod network (cbr0) (Minhan)
 
 P2 - Kube-proxy Monitoring (Need more background from Tim on this feature)
 
+- [28664](https://github.com/kubernetes/kubernetes/issues/28664)
+
 P3. DNS Domain Name format flip.
 
