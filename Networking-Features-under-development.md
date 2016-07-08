@@ -8,31 +8,31 @@ Tracking Issues:
 P0 - DNS SPOF, Autoscaling and GKE concerns - SPOF and upgrade path without downtime.
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28648
+- [28648](https://github.com/kubernetes/kubernetes/issues/28648)
 
 P0 - Resolve cbr0 hairpin packets issue - either a) push for kernel fix, b) tunnel laundry 
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28650
+- [28650](https://github.com/kubernetes/kubernetes/issues/28650)
 
 P0 - Network Plugin + Container runtime interface. Node team is working on container runtime interface. Network plugin has to fit in. We must maintain the integrity of the plugin boundary.
 
 P1 - IP Subnets for Nodes (Need Prashanth to help design "cloud provider" interface)
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28651
+- [28651](https://github.com/kubernetes/kubernetes/issues/28651)
 
 P1 - Ingress+Letsencrypt addon
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/19899
+- [19899](https://github.com/kubernetes/kubernetes/issues/19899)
 
 P1 - CNI/Kubenet Continue to push as much functionality as possible to upstream.
 
 P1/P2 - DNS Performance improvements
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28366
+- [28366](https://github.com/kubernetes/kubernetes/issues/28366)
 
 P1.5 - DNS Stub Zones - Using Config Maps
 
