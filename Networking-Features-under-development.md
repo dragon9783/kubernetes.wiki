@@ -31,6 +31,9 @@ P1 - CNI/Kubenet Continue to push as much functionality as possible to upstream.
 
 P1/P2 - DNS Performance improvements
 
+Tracking Issues:
+https://github.com/kubernetes/kubernetes/issues/28366
+
 P1.5 - DNS Stub Zones - Using Config Maps.
 
 P1.5 - Integrating closely with flannel and/or Calico, via network plugins.
