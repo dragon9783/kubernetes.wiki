@@ -2,6 +2,9 @@
 
 P0 - Source IP Preservation - change GCE load-balancer strategy to health-checks.
 
+Tracking Issues:
+- https://github.com/kubernetes/kubernetes/issues/28647
+
 P0 - DNS SPOF, Autoscaling and GKE concerns - SPOF and upgrade path without downtime.
 
 P0 - Resolve cbr0 hairpin packets issue - either a) push for kernel fix, b) tunnel laundry 
