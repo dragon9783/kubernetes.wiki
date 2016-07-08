@@ -37,16 +37,16 @@ Tracking Issues:
 P1.5 - DNS Stub Zones - Using Config Maps
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28652
+- [28652](https://github.com/kubernetes/kubernetes/issues/28652)
 
 P1.5 - Integrating closely with flannel and/or Calico, via network plugins.
 
 Tracking Issues:
-https://github.com/kubernetes/kubernetes/issues/28653
+- [28653](https://github.com/kubernetes/kubernetes/issues/28653)
 
 P2 - Decouple bootstrapping for host network and pod network (cbr0) (Minhan)
 
-https://github.com/kubernetes/kubernetes/issues/28654
+- [28654](https://github.com/kubernetes/kubernetes/issues/28654)
 
 P2 - Kube-proxy Monitoring (Need more background from Tim on this feature)
 
