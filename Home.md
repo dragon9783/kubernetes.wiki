@@ -27,11 +27,12 @@ Current components/efforts/teams and their gh teams and leads:
   * Service/Endpoints: @bprashanth, labels: team/cluster
   * GC: @mikedanese, labels: team/control-plane
   * Namespace: @derekwaynecarr, labels: team/control-plane
-  * PersistentVolume: @saadali, @jsafrane, labels: team/cluster
   * PodAutoscaler: see auto-scaling
   * ResourceQuota: @derekwaynecarr, labels: team/control-plane
   * ServiceAccount: @liggitt, labels: team/control-plane
   * Route: @cjcullen, labels: team/cluster
+  * Volume/AttachDetach: @saad-ali, labels: team/cluster
+  * Volume/PersistentVolume: @jsafrane, @saad-ali, labels: team/cluster
 * Auto-scaling: @kubernetes/autoscaling, @fgrzadkowski, labels: area/autoscaling, team/control-plane
 * DNS: @ArtfulCoder, labels: team/cluster
 * Scalability, including scheduler performance/scalability: @kubernetes/sig-scalability, @wojtek-t, labels: team/control-plane
